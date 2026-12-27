@@ -113,6 +113,8 @@ scripts/build-apk-6.18.sh
 - `scripts/build-apk-6.18.sh` — 用 `--apk-local --mu300-module-profile 6.18` 编译音频模块并打包 APK
 - `scripts/install-mifi.sh` — 通过 SSH 上传、备份、安装并校验
 
+> 注：脚本经 GitHub 网页上传，克隆后默认没有可执行位；如直接运行报 `Permission denied`，请先执行 `chmod +x scripts/*.sh`，或用 `bash scripts/xxx.sh` 运行。
+
 ## 上游与许可
 
 - [kanoqwq/mifi-sip-openwrt](https://github.com/kanoqwq/mifi-sip-openwrt)（GPL-3.0）
