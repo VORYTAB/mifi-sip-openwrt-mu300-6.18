@@ -1,0 +1,7 @@
+# 构建产物
+out/
+dist/*.apk
+*.tar.gz
+__pycache__/
+*.pyc
+.DS_Store
