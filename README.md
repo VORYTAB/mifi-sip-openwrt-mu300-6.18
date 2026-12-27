@@ -70,7 +70,7 @@ echo '{}' | /usr/sbin/e5-sip-gateway rpc call status | jsonfilter -e '@.audio_re
 
 ## 从源码自行构建
 
-环境：Linux x86_6<、Docker、Python 3、Go 1.26.10（`/usr/local/go/bin`）、Node.js、git、curl。磁盘预留约 15 GB。
+环境：Linux x86_64、Docker、Python 3、Go 1.26.10（`/usr/local/go/bin`）、Node.js、git、curl。磁盘预留约 15 GB。
 
 ### 1) 编译 Linux 6.18.54 内核与模块
 
