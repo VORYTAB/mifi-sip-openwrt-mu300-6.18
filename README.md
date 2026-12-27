@@ -34,6 +34,10 @@ agdsp_access: version magic '7.2.8 SMP preempt mod_unload aarch64' should be '6.
 SHA-256: ecdc041e3b123648d328b938bb00267ce50c8ed2ffc726de97e44bd7f4c7947c
 ```
 
+## 上游资料离线归档
+
+为防上游仓库或发布资产被删除 / 改写，Release [**upstream-archive-20261227**](https://github.com/VORYTAB/mifi-sip-openwrt-mu300-6.18/releases/tag/upstream-archive-20261227) 保存了全部上游资料快照（`upstream-archive-20261227.tar.zst`，180,848,637 字节，SHA-256 `cc3fae1bd655a24457e2bf49728ba9ff2e602bb66b7f3cd1cee8bd9cea2b0e98`）：mifi-sip-openwrt @`193ae76`、mu300-linux @`b9c7c6c`、mifi-sip-audio-assets @`824028e`（tag `audio-r26`）、audio-r26 三个发布资产，以及 `linux-6.18.54.tar.xz` 与 `sha256sums.asc`。内容清单、校验方法与离线使用方式见 [UPSTREAM-ARCHIVE.md](UPSTREAM-ARCHIVE.md)。
+
 ## 安装（在随身 WiFi 上）
 
 ```sh
